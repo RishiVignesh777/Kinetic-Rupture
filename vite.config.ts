@@ -4,8 +4,8 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-    base: '/Kinetic-Rupture/',
   return {
+    base: '/Kinetic-Rupture/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
